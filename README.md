@@ -10,7 +10,7 @@
 
 ## Sobre mim
 
-Meu nome é Lucas Augusto Oliveira de Souza, estudante de Tecnólogo em Banco de Dados na FATEC São José dos Campos, com background multidisciplinar em Gestão da Produção Industrial (FATEC) e Pós-Graduação em Administração de Empresas. Minha transição para a área de tecnologia foi motivada por uma sólida aptidão em exatas e pelo interesse em resolver problemas complexos através da programação.
+Meu nome é Lucas Augusto Oliveira de Souza, estudante de Tecnólogo em Banco de Dados na FATEC São José dos Campos, com background multidisciplinar em Gestão da Produção Industrial (FATEC) e Pós-Graduação em Administração de Empresas. Minha transição para a área de tecnologia foi motivada pelo interesse maior na área analítica voltada na resolução de problemas através da programação.
 
 Antes da tecnologia, construí minha carreira na indústria, na TECHFIVE, passando por expedição, Planejamento e Controle da Produção e Gerência de Operações, em que coordenei uma equipe de cerca de 50 pessoas nos setores de produção, expedição, logística interna, transporte e manutenção. Nesse período, trabalhei com sistemas ERP, indicadores (KPIs) e manutenção das normas ISO 9001 e ISO 14001, propondo melhorias nos sistemas para tornar os processos mais eficientes. Essa vivência me deu uma visão de negócio que hoje aplico no desenvolvimento de software.
 
